@@ -1,0 +1,2 @@
+/vouch    https://vouch.torik-ai.com  301!
+/vouch/*  https://vouch.torik-ai.com/:splat  301!
