@@ -1,2 +1,4 @@
 /vouch    https://vouch.torik-ai.com  301!
 /vouch/*  https://vouch.torik-ai.com/:splat  301!
+/latchway    https://latchway.torik-ai.com  301!
+/latchway/*  https://latchway.torik-ai.com/:splat  301!
