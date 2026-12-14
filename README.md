@@ -8,6 +8,12 @@ The homepage is `index.html` and `home/`. It uses the exported site’s fonts,
 wordmark styling and star field. The chart uses synthetic data and runs in
 the browser. Booking opens an email draft for the visitor to send.
 
+The homepage uses the same GPU animation as Technology. After an export,
+check the chunk path and module ID in `home/chrome.js` against the new
+`startGpuSilk` export. Verify the pulse, pause and play controls. A still
+engraving replaces the animation when reduced motion or data saving is
+enabled, or when the GPU renderer is unavailable.
+
 The original Next.js homepage export now lives under `technology/` with
 its interactive examples and readiness checklist. Keep its HTML and
 page data together. When replacing the static export, preserve the standalone

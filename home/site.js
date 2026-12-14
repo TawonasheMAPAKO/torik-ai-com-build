@@ -113,14 +113,3 @@ run.addEventListener('click', () => {
     chart.animate([{opacity: 0.3}, {opacity: 1}], {duration: 400});
   }
 });
-
-// Fine engraving behind the desktop preview. No continuous rendering loop.
-const wave = byId('wave');
-for (let i = 0; i < 44; i++) {
-  const path = document.createElementNS(wave.namespaceURI, 'path');
-  const t = i / 43;
-  path.setAttribute('d', 'M 0 ' + (540 + t * 50) + ' C 325 ' + (380 + 295*t) +
-    ', 395 ' + (815 - 545*t) + ', 700 ' + (372 + 112*t) + ' S 1000 ' +
-    (80 - 270*t) + ', 1210 ' + (325 - 295*t));
-  wave.append(path);
-}

@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="/_next/static/chunks/2atolsny8wlgb.css">
   <link rel="stylesheet" href="/home/site.css">
   <script src="/home/site.js" defer></script>
+  <script type="module" src="/home/chrome.js"></script>
 </head>
 <body>
   <div aria-hidden="true" class="space"><i class="far"></i><i class="mid"></i><i class="near"></i></div>
@@ -39,46 +40,53 @@
   </header>
   <main id="main">
     <section class="intro" aria-labelledby="headline">
-      <svg id="wave" viewBox="0 0 1200 640" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="silk" aria-hidden="true">
+        <svg id="engraving" viewBox="-500 -500 1000 1000" fill="none"></svg>
+        <canvas id="liquid"></canvas>
+      </div>
       <div class="wrap opening">
         <div class="pitch">
           <p class="kicker">Offline compliance · Zimbabwe</p>
-          <h1 id="headline">Compliance<br>that stays inside<br><span>your walls.</span></h1>
+          <h1 id="headline"><span class="chrome-text">Compliance</span><br><span class="chrome-text">that stays inside</span><br><span class="chrome-text">your walls.</span></h1>
           <p class="lead">Banks and pension funds can check customer files and contributions on their own servers. Your team makes every decision.</p>
           <div class="actions">
             <a class="cta demo" href="mailto:tmapako@torik-ai.com?subject=Live%20Torik%20demo%20request">Book a live demo <svg aria-hidden="true"><use href="#out"/></svg></a>
             <a class="cta outline" href="#pilot">Ask about a pilot</a>
           </div>
         </div>
-        <div class="preview" id="offline">
-          <div class="panel">
-            <div class="panel-top">
-              <h2><svg aria-hidden="true"><use href="#layers"/></svg>Torik Steward</h2>
-              <span class="status">Local demo</span>
+        <div class="silk-controls">
+          <button id="pulse" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="10"/></svg>Send a pulse</button>
+          <button id="motion" aria-label="Pause animation" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14"/></svg></button>
+        </div>
+      </div>
+      <div class="wrap preview" id="offline">
+        <div class="panel">
+          <div class="panel-top">
+            <h2><svg aria-hidden="true"><use href="#layers"/></svg>Torik Steward</h2>
+            <span class="status">Local demo</span>
+          </div>
+          <div class="report">
+            <div class="between">
+              <h3>Contribution review</h3>
+              <span class="mono">USD</span>
             </div>
-            <div class="report">
-              <div class="between">
-                <h3>Contribution review</h3>
-                <span class="mono">USD</span>
-              </div>
-              <div class="figures">
-                <div><span>Employers</span><b id="employers">12</b></div>
-                <div><span>Findings</span><b id="findings">5</b></div>
-                <div><span>Outstanding</span><b id="outstanding">$18,765.50</b></div>
-              </div>
-              <div class="chart-title" hidden><span>Scheduled contributions</span><span>Select a bar</span></div>
-              <div id="chart" role="group" aria-label="Select an employer to inspect their payment" hidden></div>
-              <div class="detail" aria-live="polite" aria-atomic="true">
-                <strong id="employer">EMP-07</strong>
-                <span id="result">Unpaid month</span>
-                <span id="amount">$18,420.00 due</span>
-              </div>
+            <div class="figures">
+              <div><span>Employers</span><b id="employers">12</b></div>
+              <div><span>Findings</span><b id="findings">5</b></div>
+              <div><span>Outstanding</span><b id="outstanding">$18,765.50</b></div>
             </div>
-            <div class="panel-bottom">
-              <span id="notice" role="status">Synthetic data · Runs offline</span>
-              <button id="run" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 4 13 8-13 8z"/></svg>Run check</button>
-              <noscript>Sample results</noscript>
+            <div class="chart-title" hidden><span>Scheduled contributions</span><span>Select a bar</span></div>
+            <div id="chart" role="group" aria-label="Select an employer to inspect their payment" hidden></div>
+            <div class="detail" aria-live="polite" aria-atomic="true">
+              <strong id="employer">EMP-07</strong>
+              <span id="result">Unpaid month</span>
+              <span id="amount">$18,420.00 due</span>
             </div>
+          </div>
+          <div class="panel-bottom">
+            <span id="notice" role="status">Synthetic data · Runs offline</span>
+            <button id="run" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 4 13 8-13 8z"/></svg>Run check</button>
+            <noscript>Sample results</noscript>
           </div>
         </div>
       </div>
@@ -91,7 +99,7 @@
     <section class="wrap catalogue" id="products" aria-labelledby="portfolio">
       <div>
         <p class="kicker">Our products</p>
-        <h2 id="portfolio">Explore TORIK-AI</h2>
+        <h2 id="portfolio" class="chrome-text">Explore TORIK-AI</h2>
         <a class="text-link" href="/technology/#offline">Try the offline challenge <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <div class="product-list">
@@ -120,7 +128,7 @@
     <section class="pilot-area" id="pilot" aria-labelledby="offer">
       <div class="wrap">
         <p class="kicker">Pension funds · Zimbabwe</p>
-        <h2 id="offer">A 90-day Steward pilot</h2>
+        <h2 id="offer" class="chrome-text">A 90-day Steward pilot</h2>
         <p class="lead">We’re looking for our first pension fund partner for a paid pilot. Start with synthetic or de-identified data on your network. We’ll compare review time per employer schedule before and during the pilot.</p>
         <div class="actions">
           <a class="cta" href="mailto:tmapako@torik-ai.com?subject=Torik%20Steward%20pilot%20enquiry">Ask about a pilot <svg aria-hidden="true"><use href="#mail"/></svg></a>
